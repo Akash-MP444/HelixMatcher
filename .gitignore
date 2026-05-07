@@ -1,0 +1,11 @@
+# Build outputs
+gene
+*.exe
+*.o
+
+# Editor
+.vscode/
+*.swp
+
+# Data
+output/
