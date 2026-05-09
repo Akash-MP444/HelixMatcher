@@ -2,10 +2,15 @@
 gene
 *.exe
 *.o
+*.obj
 
 # Editor
 .vscode/
 *.swp
 
-# Data
+# Data / generated output
 output/
+
+# OS files
+.DS_Store
+Thumbs.db
